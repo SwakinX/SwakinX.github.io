@@ -37,11 +37,8 @@ draft: false
 ![maindark.png](../../assets/images/mooncaner/maindark.png)
 ## 下载安装
 
-[GitHub Release](https://github.com/SwakinX/MoonCancerLauncher/releases/tag/Download)
+[GitHub Release](https://github.com/SwakinX/MoonCancer/releases/latest)
 
-[国内下载](https://gitee.com/swakinx/mcassets/releases/download/Download/Updater.exe)
-
-下载`Updater.exe`，新建一个文件夹，将文件放到里面，例如`MoonCaner/Updater.exe`，然后运行`Updater.exe`，就会自动下载安装，同时也是更新程序
 ## 更新方式
 - 自动检测更新，在设置中开启自动检测更新
 - 手动检测更新，在设置->关于->检查更新
