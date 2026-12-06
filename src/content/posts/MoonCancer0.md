@@ -9,17 +9,6 @@ draft: false
 ---
 <font size=5>**配置不够？不能满羁绊？刷本太慢？<br>真拿你没办法，前辈 ❤，让 BB 亲来帮你吧**</font>
 
-## 功能特性
-
-- **自动战斗**：编队 → 选助战 → 指令卡/宝具循环 → 结算 → 连续作战，支持周回、主线、自由本、首通、日常任务（白纸化地球 / 冠位戴冠战）
-- **多模拟器支持**：专门适配MuMu模拟器、雷电模拟器，其他模拟器任然可用
-- **多开支持**：多个配置方案可同时运行任务，设备、调度、日志按配置隔离；同一模拟器/进程不会被重复驱动，多个同名进程时弹窗选择
-- **图像识别**：OpenCV 模板匹配 + RapidOCR 文字识别，推理引擎可选 onnxruntime / openvino
-- **战斗辅组**：基于 pymem 特征码扫描，支持修改攻击/生命/NP、快速强化、清空敌方血条
-- **任务调度**：任务完成后可计划关机/休眠，多开时延迟到最后一个任务结束，支持挂机循环（按 AP 自动等待）
-- **守护机制**：断线重连、游戏崩溃自动重启、维护检测、连续失败熔断（自动保存现场截图）
-- **其他**：多配置方案、每日免费抽卡、剧情 TTS 朗读、开机自启、系统托盘、中/繁/英/日多语言、自动检查更新
-
 ## 功能简介
 
 - [`日常任务`](../mooncancer1#日常任务)：打开模拟器，打开游戏，抽每日友情池，打白纸化或戴冠战结束
@@ -96,7 +85,10 @@ draft: false
 - `推理引擎`设置OCR推理引擎，onnxruntime内存占用少，openvino速度快占用内存多，如果没有问题建议朗读时追求速度再切换openvino
 - `连接等待时间`如果自动启动模拟器时，模拟器启动时间过长导致没连上，可以增加等待时间
 - `开机自启`可以选择配置和日常任务，在电脑系统启动后自动执行日常任务
-- 剩下的设置没啥好讲的了，自己看着选
+### 接口设置
+![apisetting](../../assets/images/mooncaner/apisetting.png)
+- 开启接口生成令牌并复制到插件设置里即可
+- 开启后可以通过接口使用MoonCancer的能力，具体查看[接口文档](https://github.com/SwakinX/MoonCancer/blob/main/docs/api-contract.md)、[AI接入文档](https://github.com/SwakinX/MoonCancer/blob/main/docs/api-usage-guide.md)，直接体验可以使用[deepseek harness插件](https://github.com/SwakinX/dsh-mooncancer)，其他智能体接入可以参考这个插件和文档让AI写一个对应插件。
 :::tip
 这里简单说一下怎么找到自己模拟器的虚拟机名称，打开模拟器，再打开任务管理，在进程里找到占用最高的模拟器相关进程(这里以mumu为例)，右键打开文件所在的位置，就可以直到程序，复制名称就行了，要包括.exe。
 或者直接问AI一般也能得到一个比较准确的答案，可以参考着找一下，就问 **XX模拟器的虚拟机进程名称是什么**
@@ -116,6 +108,12 @@ draft: false
 ```
 
 - 如果同时使用BBChannel，反复出现上诉问题，将`MoonCancer\assets\static`文件夹复制到BBchannel里面的`dist\BBchannel64\airtest\core\android\static`覆盖，这个方式同样能解决BBChannel的连接问题
+
+<a id="sponsor"></a>
+## 赞助与支持
+
+如果 MoonCancer 对你有帮助，可以[领大会员每月B币](https://account.bilibili.com/account/big/myPackage) B 站充电支持：[前往充电](https://space.bilibili.com/11779164)
+
 ## 问题反馈
-- 遇到错误请在这里[反馈](https://github.com/SwakinX/MoonCancerLauncher/issues)，尽量在出现问题的地方截屏或录屏，并给出log以及场景描述，出问题的时候会自己截图有的话也带上，最好用模拟器自带的方式截屏和录屏
+- 遇到错误请在这里[提交 Issue](https://github.com/SwakinX/MoonCancer/issues)，尽量在出现问题的地方截屏或录屏，并给出log以及场景描述，出问题的时候会自己截图有的话也带上，最好用模拟器自带的方式截屏和录屏
 
